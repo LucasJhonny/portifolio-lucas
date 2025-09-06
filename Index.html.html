@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas Jhonny | Desenvolvedor Front-End</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #0f0f0f;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1c1c1c, #000000);
+      padding: 40px 20px;
+      border-bottom: 1px solid #222;
+    }
+
+    .perfil {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .perfil img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      background-color: transparent;
+      border: 3px solid #00ff88;
+      box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+      animation: brilho 2s infinite alternate;
+    }
+
+    @keyframes brilho {
+      0% {
+        box-shadow: 0 0 10px #00ff88;
+      }
+      100% {
+        box-shadow: 0 0 25px #00ff88;
+      }
+    }
+
+    .perfil .info {
+      text-align: left;
+    }
+
+    .perfil .info h1 {
+      font-size: 2.5em;
+      color: #00ff88;
+      margin-bottom: 5px;
+    }
+
+    .perfil .info p {
+      font-size: 1.1em;
+      color: #aaa;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: #e0e0e0;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00ff88;
+    }
+
+    .conteudo {
+      background-color: #1a1a1a;
+      padding: 40px;
+      border-radius: 10px;
+      max-width: 900px;
+      margin: 50px auto;
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.1);
+    }
+
+    .conteudo h2 {
+      font-size: 2em;
+      color: #00ff88;
+      margin-bottom: 20px;
+    }
+
+    .conteudo p {
+      font-size: 1.1em;
+      color: #ccc;
+      margin-bottom: 15px;
+    }
+
+    .btn-contato {
+      display: inline-block;
+      background-color: #00ff88;
+      color: #0f0f0f;
+      padding: 12px 25px;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: all 0.3s ease;
+    }
+
+    .btn-contato:hover {
+      background-color: #00cc6a;
+      box-shadow: 0 0 15px #00ff88;
+      transform: scale(1.05);
+    }
+
+    .redes-sociais {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .redes-sociais img {
+      width: 45px;
+      height: 45px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-radius: 50%;
+      background-color: #222;
+      padding: 5px;
+    }
+
+    .redes-sociais img:hover {
+      transform: scale(1.2);
+      box-shadow: 0 0 10px #00ff88;
+    }
+
+    .qr-code {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .qr-code img {
+      width: 140px;
+      height: 140px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+    }
+
+    footer {
+      background-color: #111;
+      color: #888;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      border-top: 1px solid #222;
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      .conteudo {
+        padding: 25px;
+        margin: 30px 15px;
+      }
+
+      .perfil {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .perfil .info {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="perfil">
+      <img src="lucas.jpg.jpg"alt=foto de lucas" />
+
+      <div class="info">
+        <h1>Lucas Jhonny</h1>
+        <p>Desenvolvedor Front-End | TI | Suporte TI | Helpdesk</p>
+      </div>
+    </div>
+    <nav>
+      <a href="#sobre">Sobre Mim</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="conteudo" id="sobre">
+      <h2>Sobre Mim</h2>
+      <p>Atualmente, trabalho como Analista de Suporte de TI na InfoControl, oferecendo suporte técnico para sistemas de gestão comercial, ERP e PDV. Colaboro com a equipe no atendimento de chamados, resolução de incidentes e implantação de soluções, garantindo eficiência e continuidade operacional para nossos clientes. Minha abordagem foca na qualidade e na agilidade, contribuindo para o sucesso das operações. 
+
+        Estou cursando Análise e Desenvolvimento de Sistemas na Wyden, fortalecendo meus conhecimentos em programação e suporte técnico. Além disso, possuo experiência prática em ambientes de suporte técnico e help desk. Meu objetivo é aprimorar minhas habilidades técnicas enquanto agrego valor às equipes e projetos nos quais estou inserido.</p>
+    </section>
+
+    <section class="conteudo" id="projetos">
+      <h2>Projetos Recentes</h2>
+      <p><strong>Portfólio Interativo:</strong> Site pessoal com animações suaves e navegação fluida.</p>
+      <p><strong>Landing Page para Startup:</strong> Design moderno com foco em conversão e performance.</p>
+      <p><strong>Dashboard de Dados:</strong> Interface dinâmica para visualização de métricas em tempo real.</p>
+    </section>
+
+    <section class="conteudo" id="contato">
+      <h2>Entre em Contato</h2>
+      <p>Está buscando alguém para colaborar em projetos digitais? Estou disponível para freelas, parcerias e oportunidades profissionais.</p>
+      <a href="mailto:lucasjohnny2262@gmail.com" class="btn-contato">Enviar E-mail</a>
+    </section>
+
+    <section class="conteudo" id="conecte">
+      <h2>Conecte-se comigo</h2>
+      <p>Me acompanhe nas redes sociais ou envie uma mensagem direta pelo WhatsApp.</p>
+
+      <div class="redes-sociais">
+        <a href="https://www.linkedin.com/in/lucas-jhonny-48708b288" target="_blank" aria-label="LinkedIn">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" />
+        </a>
+        <a href="https://github.com/lucasdev" target="_blank" aria-label="GitHub">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="GitHub" />
+        </a>
+        <a href="https://www.instagram.com/lucas_jhonny21/" target="_blank" aria-label="Instagram">
+          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" />
+        </a>
+        <a href="https://wa.me/5592985159012?text=Olá%20Lucas,%20vi%20seu%20site%20e%20gostaria%20de%20conversar!" target="_blank" aria-label="WhatsApp">
+          <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" />
+        </a>
